@@ -63,8 +63,8 @@
 
 ##7
 
-words = ["apple", "banana", "cat", "dog"]
+# words = ["apple", "banana", "cat", "dog"]
 
-result = sorted(words, key=lambda word: word[-1])
+# result = sorted(words, key=lambda word: word[-1])
 
-print(result)
+# print(result)
